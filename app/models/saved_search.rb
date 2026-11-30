@@ -43,14 +43,14 @@ end
 # Table name: saved_searches
 #
 #  id               :bigint           not null, primary key
-#  user_id          :integer          not null
-#  query            :string           not null
 #  compiled_query   :string
 #  frequency        :integer          not null
-#  last_post_id     :integer          not null
 #  last_searched_at :datetime         not null
+#  query            :string           not null
 #  created_at       :datetime         not null
 #  updated_at       :datetime         not null
+#  last_post_id     :integer          not null
+#  user_id          :integer          not null
 #
 # Indexes
 #
