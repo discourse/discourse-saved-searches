@@ -8,7 +8,10 @@ sv:
   site_settings:
     saved_searches_enabled: "Tillåt att användare har sparade sökningar"
     saved_searches_min_trust_level: "Lägsta förtroendenivå för att ha sparade sökningar"
+    saved_searches_allowed_groups: "Tillåt användare i dessa grupper att spara sökningar"
     max_saved_searches: "Maximalt antal sparade sökningar"
+    keywords:
+      saved_searches_allowed_groups: "saved_searches_min_trust_level|sparade sökningar|lägsta förtroendenivå för sparade sökningar"
   system_messages:
     saved_searches_notification:
       title: "Nya sökresultat"
