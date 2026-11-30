@@ -11,11 +11,11 @@ end
 # Table name: saved_search_results
 #
 #  id              :bigint           not null, primary key
-#  saved_search_id :integer          not null
-#  post_id         :integer          not null
-#  notification_id :bigint
 #  created_at      :datetime         not null
 #  updated_at      :datetime         not null
+#  notification_id :bigint
+#  post_id         :integer          not null
+#  saved_search_id :integer          not null
 #
 # Indexes
 #

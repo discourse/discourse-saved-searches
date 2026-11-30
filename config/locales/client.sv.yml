@@ -8,6 +8,7 @@ sv:
   js:
     saved_searches:
       title: "Sparade sökningar"
+      description: "Spara upp till %{count} sökningar och få aviseringar om nya sökresultat. Du kan välja hur ofta du vill få dem för varje sökning."
       none: "Ingen sparad sökning har definierats."
       add: "Lägg till"
       remove: "Ta bort"
